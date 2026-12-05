@@ -30,10 +30,3 @@ package.path = table.concat({
 }, ";")
 require("rex-navigator").setup()
 
--- >>> claude-resume >>>
--- Managed by rex-claude-resume's install.sh; uninstall.sh removes it.
-dofile("/Users/wassim/.config/rex/plugins/claude-resume/init.lua").setup({
-  profiles = { "/Users/wassim/.claude", "/Users/wassim/.claude_configs/personal", },
-  commands = { ["/Users/wassim/.claude_configs/personal"] = "clp", },
-})
--- <<< claude-resume <<<
