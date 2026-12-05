@@ -13,7 +13,6 @@ rex.unbind("cmd+d") -- pane.split.right
 rex.unbind("cmd+shift+enter") -- pane.zoom
 
 rex.bind("cmd+shift+t", "pane.move_to_new_tab")
-rex.bind("cmd+shift+k", "session.new")
 
 rex.bind("shift+left", "pane.resize", { direction = "left" })
 rex.bind("shift+right", "pane.resize", { direction = "right" })
@@ -29,4 +28,7 @@ package.path = table.concat({
   package.path,
 }, ";")
 require("rex-navigator").setup()
+
+-- cmd-shift-k: jump to an open session or open a project folder as one
+dofile(home .. "/.config/rex/session-picker.lua").setup({ key = "cmd+shift+k" })
 
