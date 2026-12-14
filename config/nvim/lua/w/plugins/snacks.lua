@@ -258,7 +258,7 @@ local file_picker_actions = {
         ['PATH'] = item.file,
         ['PATH (CWD)'] = vim.fn.fnamemodify(item.file, ':.'),
         ['PATH (HOME)'] = vim.fn.fnamemodify(item.file, ':~'),
-        ['URI'] = vim.uri_from_fname(item.file),
+        ['URI'] = vim.uri.from_fname(item.file),
       }
 
       local options = vim.tbl_filter(function(val)

@@ -12,7 +12,7 @@ end, { desc = 'lsp: format with language servers' })
 
 vim.api.nvim_create_user_command('MessagesToBuffer', function()
   local buf = vim.api.nvim_create_buf(false, true)
-  local messages = vim.split(vim.api.nvim_exec2('messages', { output = true }).output, '\n')
+  local messages = vim.api.nvim_exec2('messages', { output = true }).output
   vim.api.nvim_buf_set_lines(buf, 0, -1, false, messages)
   vim.bo[buf].modifiable = false
   vim.bo[buf].bufhidden = 'wipe'
